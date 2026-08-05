@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The AI Grind
 
 Welcome to my journey from phone sales to AI engineering.
@@ -18,3 +19,7 @@ Welcome to my journey from phone sales to AI engineering.
 
 Next objective:
 Build my first Python application.
+=======
+# The-AI-Grind
+building real projects while learning Python, Git, Linux, Docker, and AI Agents
+>>>>>>> origin/main
